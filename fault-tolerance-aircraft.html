@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fault tolerance and reliability of aircraft systems · Daniel Itunu</title>
+<meta name="claude:search" content="A blog article page from a software engineer's portfolio, about fault tolerance and redundancy in aircraft systems. Readers scroll a single centred white column of text with a title, date and back link. Light grey background and tight black type, like a clean reading view.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e6e7e9,#0c0c0c);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);--muted:light-dark(#76787c,#8f8f8f);--line:light-dark(#e6e7e9,#2a2a2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 "Inter Tight",Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,5vh,56px) 20px 72px}
+.back{display:inline-flex;gap:6px;color:var(--muted);font-weight:500;font-size:14px;text-decoration:none;margin:0 0 18px}
+.back:hover{color:var(--ink)}
+article{background:var(--card);border-radius:16px;padding:clamp(28px,6vw,64px)}
+.label{font-size:14px;font-weight:700;color:var(--muted);letter-spacing:-.01em;margin:0 0 14px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:500;letter-spacing:-.04em;margin:0 0 14px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 32px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+article p{margin:0 0 1.2em;max-width:65ch}
+article p.lede{font-size:21px;line-height:1.6;letter-spacing:-.01em}
+ol{margin:0 0 1.4em;padding-left:1.3em;max-width:65ch}
+li{margin:0 0 .7em;padding-left:.2em}
+li strong,blockquote{font-weight:600}
+blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ink);font-size:20px;line-height:1.55;letter-spacing:-.01em}
+cite{font-style:italic}
+.foot{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="blog.html">← Back to blog</a>
+
+<article>
+  <p class="label">Software engineering</p>
+  <h1>Fault tolerance and reliability of aircraft systems</h1>
+  <p class="meta">Daniel Itunu · March 2026 · 2 min read</p>
+
+  <p class="lede">Commercial aircraft fly through storms, turbulence and extreme cold, yet serious accidents happen roughly once in millions of flights. Air travel is the safest way to travel, which makes the airliner one of the most fault-tolerant systems ever built. So how do engineers make something so complex so dependable?</p>
+
+  <p>The answer goes back to 1956, when John von Neumann published <cite>“Probabilistic Logics and the Synthesis of Reliable Organisms from Unreliable Components.”</cite> His insight was that you don't need perfect parts to build a reliable machine. Run several copies of a component, let them vote, and a single faulty copy gets outvoted by the rest. Reliability comes from the design, not from any one part.</p>
+
+  <p>Aircraft apply this idea everywhere:</p>
+  <ol>
+    <li><strong>Engines.</strong> Airliners carry two or four engines, and each is powerful enough to keep the aircraft flying safely if another fails.</li>
+    <li><strong>Flight computers.</strong> The Boeing 777's three primary flight computers each use a different processor, from Intel, Motorola and AMD. If a design flaw affects one chip, it is very unlikely to affect the other two.</li>
+  </ol>
+
+  <p>That second point matters most. Copying the same part three times protects you against random failures, but not against a flaw built into the design itself. Using different manufacturers, an approach called dissimilar redundancy, keeps one hidden defect from taking down every backup at once.</p>
+
+  <blockquote>No single component is a single point of failure. When one part fails, a duplicate is ready to take over.</blockquote>
+
+  <p>Software works the same way. Large systems are built from many simple components that will fail sooner or later. A well-designed distributed system, like an aircraft, keeps running when one server, database or network link goes down: through replicas, automatic failover and, where it matters, independent providers.</p>
+
+  <p>The same holds for organisations. A company is a system too. When one employee takes leave or falls ill, the work should carry on. If it can't, the company has a single point of failure, and good teams design that out just as aircraft engineers do.</p>
+
+  <div class="foot">
+    <a href="blog.html">← More posts</a>
+  </div>
+</article>
+</main>
+</body>
+</html>

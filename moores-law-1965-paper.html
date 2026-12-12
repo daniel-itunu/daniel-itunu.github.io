@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takeaways from Gordon Moore's 1965 paper · Daniel Itunu</title>
+<meta name="claude:search" content="A blog article page from a software engineer's portfolio, about Moore's law, the limits of shrinking transistors and the move to multicore chips. Readers scroll a single centred white column of text with a title, date and back link. Light grey background and tight black type, like a clean reading view.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e6e7e9,#0c0c0c);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);--muted:light-dark(#76787c,#8f8f8f);--line:light-dark(#e6e7e9,#2a2a2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 "Inter Tight",Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,5vh,56px) 20px 72px}
+.back{display:inline-flex;gap:6px;color:var(--muted);font-weight:500;font-size:14px;text-decoration:none;margin:0 0 18px}
+.back:hover{color:var(--ink)}
+article{background:var(--card);border-radius:16px;padding:clamp(28px,6vw,64px)}
+.label{font-size:14px;font-weight:700;color:var(--muted);letter-spacing:-.01em;margin:0 0 14px}
+h1 cite{font-style:normal}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:500;letter-spacing:-.04em;margin:0 0 14px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 32px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+article p{margin:0 0 1.2em;max-width:65ch}
+article p.lede{font-size:21px;line-height:1.6;letter-spacing:-.01em}
+ol{margin:0 0 1.4em;padding-left:1.3em;max-width:65ch}
+li{margin:0 0 .7em;padding-left:.2em}
+li strong,blockquote{font-weight:600}
+blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ink);font-size:20px;line-height:1.55;letter-spacing:-.01em}
+cite{font-style:italic}
+article h2{font-size:24px;line-height:1.25;font-weight:600;letter-spacing:-.02em;margin:1.8em 0 .6em}
+.foot{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--ink)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="blog.html">← Back to blog</a>
+
+<article>
+  <p class="label">Electrical engineering</p>
+  <h1>Takeaways from Gordon Moore’s 1965 paper, <cite>Cramming More Components onto Integrated Circuits</cite></h1>
+  <p class="meta">Daniel Itunu · March 2026 · 4 min read</p>
+
+  <p class="lede">Computers are everywhere. The smartphone in your pocket is cheaper, smaller and faster than the room-sized computers of a few decades ago. None of that would be possible without our ability to cram more and more electronic components onto a single chip.</p>
+
+  <h2>What Moore actually said</h2>
+
+  <p>In 1965, Gordon Moore, who later co-founded Intel, observed that the number of components on an integrated circuit was doubling every year, and predicted the trend would continue. In 1975 he revised it to doubling roughly every two years. That prediction became known as Moore’s law.</p>
+
+  <p>The heart of his paper was economic, not just technical. For any given manufacturing process, there is a number of components per chip at which each component is cheapest. Pack in too few and you waste the silicon; pack in too many and too many chips come out faulty. As manufacturing improves, that sweet spot moves higher. So each generation can pack more transistors, resistors and diodes onto a chip of the same size, at a lower cost per component.</p>
+
+  <blockquote>Smaller components meant more of them per chip, and a lower cost for each one.</blockquote>
+
+  <h2>Why smaller also meant faster</h2>
+
+  <p>More transistors give a chip more capability. For decades they also made it faster, thanks to a second trend called Dennard scaling: as transistors shrank, they could switch faster while using less power each, so a chip’s power use per area stayed the same. Every new generation was smaller, faster, cheaper and no hotter. That is how computers went from room-sized machines to phones.</p>
+
+  <h2>The limits we are hitting</h2>
+
+  <p>Around 2005, Dennard scaling broke down. Transistors kept shrinking, but they started leaking current even when switched off, so faster chips ran hotter. Clock speeds stalled at roughly 3 to 5 GHz, where they still are today.</p>
+
+  <p>Shrinking itself is getting harder too. Names like “3 nm” and “2 nm” are marketing labels rather than real measurements, but some layers inside today’s transistors are only a few atoms thick. At that scale, electrons can tunnel straight through barriers that should stop them, wasting power as heat. And while the cost per transistor fell for decades, it has flattened at the newest processes, because the factories that make them cost tens of billions of dollars.</p>
+
+  <h2>Faster chips, or more of them?</h2>
+
+  <p>Imagine two ways to build a faster computer. One crams in more components to push a single processor to 50 GHz, at which point it would overheat. The other stops at a safe 5 GHz and connects many such processors to work in parallel.</p>
+
+  <p>The industry chose the second path in the mid-2000s. Instead of higher clock speeds, chips gained more cores: from one, to two, to dozens today. Performance now comes from throughput, doing many things at once, rather than from raw speed.</p>
+
+  <p>That choice moved part of the problem to software. More cores only help if a program can split its work across them. Amdahl’s law describes the limit: if 10% of a program must run in sequence, no number of cores can make it more than ten times faster. Writing software that runs well in parallel is now one of the main ways to get more performance.</p>
+
+  <h2>What comes next</h2>
+
+  <p>If shrinking slows down, engineers are finding other ways to keep packing more onto chips:</p>
+  <ol>
+    <li><strong>Building upwards.</strong> New transistor shapes, such as gate-all-around, and 3D stacking place components in layers rather than side by side.</li>
+    <li><strong>Chiplets.</strong> Several small chips are joined together in one package, which is cheaper and more reliable than making one huge chip.</li>
+    <li><strong>Specialised chips.</strong> GPUs and AI accelerators are built for one kind of work and do it far more efficiently than a general-purpose processor.</li>
+  </ol>
+
+  <p>Moore’s law in its original form may be ending, but its spirit is not. The goal was never just smaller transistors. It was more computing for less money, and engineers are still finding ways to deliver that.</p>
+
+  <div class="foot">
+    <a href="blog.html">← More posts</a>
+  </div>
+</article>
+</main>
+</body>
+</html>

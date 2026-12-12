@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Itunu</title>
+<meta name="claude:search" content="A one-screen personal portfolio for a software engineer. Readers see a short introduction and three cards: open-source contributions, a bug-fixing competition win and a startup, each with black pill links. Light grey background, white cards and tight black grotesque type, like a minimal studio or resume page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#e6e7e9,#0c0c0c);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);
+  --muted:light-dark(#76787c,#8f8f8f);--line:light-dark(#e6e7e9,#2a2a2a);
+  --pill:light-dark(#111,#f2f2f2);--on-pill:light-dark(#fff,#111)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Inter Tight",Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{min-height:100%;max-width:1240px;margin:0 auto;padding:clamp(20px,4vh,48px) 24px;display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3.5vh,36px)}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+h1{font-size:clamp(34px,4vw,54px);line-height:1;font-weight:500;letter-spacing:-.045em;margin:0 0 8px}
+.role{color:var(--muted);font-size:16px;font-weight:500;margin:0 0 12px}
+.intro{font-size:16px;max-width:68ch;margin:0}
+.intro a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.intro a:hover{text-decoration-thickness:2px}
+a{color:var(--ink);font-weight:500;text-decoration:none}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+.gh{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 20px;border-radius:999px;background:var(--muted);color:#fff;font-weight:500;white-space:nowrap;transition:opacity .2s}
+.gh:hover{opacity:.85}
+.navbtns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.gh small{font-size:11px;font-weight:500;opacity:.6}
+span.gh{cursor:default}
+span.gh:hover{opacity:1}
+.gh svg{width:18px;height:18px;fill:currentColor}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+section{background:var(--card);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.label{font-size:14px;font-weight:700;color:var(--muted);letter-spacing:-.01em;margin:0 0 10px}
+h2{font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.025em;margin:0 0 4px}
+.when{color:var(--muted);font-size:14px;margin:0 0 12px}
+h2.next{margin-top:6px;padding-top:14px;border-top:1px solid var(--line)}
+section p{margin:0 0 10px}
+ul{margin:0 0 12px;padding-left:18px}
+li{margin:0 0 8px}
+strong{font-weight:600}
+code{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.big{font-size:44px;font-weight:500;line-height:1;margin:2px 0 8px;letter-spacing:-.05em}
+.chips{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 16px;border-radius:999px;background:var(--muted);color:#fff;font-size:14px;transition:opacity .2s}
+.chips a::after{content:"↗";font-size:12px;transition:transform .2s}
+.chips a:hover{opacity:.85}
+.chips a:hover::after{transform:translate(2px,-2px)}
+@media (prefers-reduced-motion:reduce){.gh,.chips a,.chips a::after{transition:none}}
+@media (max-width:900px){.cards{grid-template-columns:1fr}header{grid-template-columns:1fr}.navbtns{justify-content:flex-start}main{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div>
+    <h1>Daniel Itunu</h1>
+    <p class="role">Software &amp; electrical engineer · Lagos, Nigeria</p>
+    <p class="intro">I'm a software engineer with 8 years' experience building software systems, currently at <a href="https://www.getrova.com/">Rova FCMB</a>. This page covers only my public work outside my day job: open-source contributions, engineering challenges and products I've built.</p>
+  </div>
+  <div class="navbtns">
+    <a class="gh" href="https://github.com/daniel-itunu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>github.com/daniel-itunu</a>
+    <a class="gh" href="blog.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.7 1.3a1 1 0 0 1 1.4 0l1.6 1.6a1 1 0 0 1 0 1.4L5.6 13.4 2 14l.6-3.6zM1 15h14v1H1z"/></svg>Blog</a>
+    <a class="gh" href="pictures.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h12a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1m0 9.5V13h12v-1.5l-3.5-4-3 3.5-2-2zM5 4.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3"/></svg>Pictures</a>
+  </div>
+</header>
+
+<div class="cards">
+
+  <section>
+    <p class="label">Open source</p>
+    <h2>Armeria</h2>
+    <p class="when">Contributor · 2023</p>
+    <p>LINE's open-source Java framework for microservices. Two fixes merged:</p>
+    <ul>
+      <li><strong>A bug I found myself:</strong> fixed a local build failure when a file path contained a space.</li>
+      <li><strong>An open defect:</strong> removed <code>[</code> and <code>]</code> from allowed path characters.</li>
+    </ul>
+    <div class="chips">
+      <a href="https://github.com/line/armeria/pull/4617">Pull request #4617</a>
+      <a href="https://github.com/line/armeria/pull/4615">Pull request #4615</a>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Competition</p>
+    <h2>Ultimate AWS BugBuster</h2>
+    <p class="when">Winner · AWS re:Invent 2021</p>
+    <p class="big">686 bugs</p>
+    <p>Fixed in Java and Python over about 90 hours as "danielsoft", finishing first in the challenge that set the Guinness World Record for the largest bug-fixing challenge.</p>
+    <div class="chips">
+      <a href="https://aws.amazon.com/blogs/machine-learning/aws-bugbust-sets-the-guinness-world-record-for-the-largest-bug-fixing-challenge/">AWS blog</a>
+      <a href="https://stackoverflow.blog/2021/12/09/smashing-bugs-to-set-a-world-record-aws-bugbust/">Stack Overflow blog</a>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">Startups</p>
+    <h2>Vasacom</h2>
+    <p class="when">Co-founder and CTO · 2021</p>
+    <p>Bootstrapped without outside funding.</p>
+    <ul>
+      <li><strong>4 live customers</strong>, with over a billion in sales transactions processed.</li>
+    </ul>
+    <h2 class="next">Fintegrity</h2>
+    <p class="when">Co-founder and CTO · 2026</p>
+    <p>Transaction monitoring built for Nigerian banks and fintechs, designed to scale to markets worldwide.</p>
+    <ul>
+      <li><strong>1 customer</strong> on the waitlist.</li>
+    </ul>
+    <div class="chips">
+      <a href="https://vasacom.com/">vasacom.com</a>
+      <a href="https://www.getfintegrity.com/">getfintegrity.com</a>
+    </div>
+  </section>
+
+</div>
+
+</main>
+</body>
+</html>
